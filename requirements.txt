@@ -1,0 +1,8 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+numpy
+scipy
+soundfile
+onnxruntime
+huggingface_hub
+supertonic @ git+https://github.com/supertone-oss-archive/supertonic-py.git@df0f9686dac7fbbde391b759e2ee5286a3737622
